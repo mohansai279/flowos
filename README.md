@@ -4,6 +4,12 @@ One workspace for code, GitHub, terminal, tasks, docs and logs, connected by the
 
 ![FlowOS with a task open: related files, commits, docs and logs on the left, the editor and terminal on the right](docs/screenshots/task-context.jpg)
 
+## Watch the full explanation
+
+[![Watch on YouTube: 6 tools, 1 app. The full code explained from zero](docs/screenshots/video.jpg)](https://youtu.be/5GL9iZ2Oj3M)
+
+47 minutes: a real bug fixed inside FlowOS, then the main backend and frontend code, part by part.
+
 **Built with** React, Vite, Monaco, xterm.js, Node.js, Express, WebSockets, PostgreSQL, Git and Docker.
 
 ## What it does
